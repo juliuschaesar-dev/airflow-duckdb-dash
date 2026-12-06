@@ -21,7 +21,7 @@ from pipeline.validate import DataQualityError, validate_market_data
 
 logger = logging.getLogger(__name__)
 
-DATA_DIR = os.environ.get("CRYPTO_DATA_DIR", "/opt/airflow/data")
+DATA_DIR = os.environ["CRYPTO_DATA_DIR"]
 DB_PATH = os.path.join(DATA_DIR, "crypto.duckdb")
 TOP_N_COINS = int(os.environ["CRYPTO_TOP_N"])
 API_BASE_URL = os.environ["CRYPTO_API_BASE_URL"]

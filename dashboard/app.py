@@ -27,7 +27,7 @@ from constants import (
     PRICE_CHANGE_COLORS,
 )
 
-DB_PATH = os.environ.get("CRYPTO_DB_PATH", "/app/data/crypto.duckdb")
+DB_PATH = os.environ["CRYPTO_DB_PATH"]
 REFRESH_INTERVAL_MS = int(os.environ["CRYPTO_REFRESH_MS"])
 
 # Coin chips offered in the filter bar (top N by market cap in the latest
